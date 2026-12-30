@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "topic": "Am Morgen",
+    "translation": "I get up early. Then I drink a coffee.",
+    "tokens": [
+      { "de": "Ich", "en": "I" },
+      { "de": "stehe", "en": "get up (aufstehen)" },
+      { "de": "früh", "en": "early" },
+      { "de": "auf", "en": "get up (aufstehen)", "after": "." },
+      { "de": "Dann", "en": "then" },
+      { "de": "trinke", "en": "drink" },
+      { "de": "ich", "en": "I" },
+      { "de": "einen", "en": "a" },
+      { "de": "Kaffee", "en": "coffee (der Kaffee)", "after": "." }
+    ]
+  }
+]
